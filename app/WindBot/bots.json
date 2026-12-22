@@ -1,0 +1,407 @@
+[
+    {
+        "name": "ABC－神龍殲滅者",
+        "deck": "ABC",
+        "difficulty": 3,
+        "masterRules": [
+            5
+        ]
+    },
+    {
+        "name": "幻變騷靈",
+        "deck": "Altergeist",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "青眼白龍",
+        "deck": "Blue-Eyes",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "青眼儀式",
+        "deck": "BlueEyesMaxDragon",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "勇者",
+        "deck": "Brave",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "效果傷害",
+        "deck": "Burn",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "連鎖效果傷害",
+        "deck": "ChainBurn",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "電子界族",
+        "deck": "ST1732",
+        "difficulty": 2,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "黑魔導",
+        "deck": "DarkMagician",
+        "difficulty": 3,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "教導",
+        "deck": "Dogmatika",
+        "difficulty": 3,
+        "masterRules": [
+            5
+        ]
+    },
+    {
+        "name": "真紅眼龍騎士",
+        "deck": "Dragun",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "龍盟",
+        "deck": "Dragunity",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "憑依裝備",
+        "deck": "FamiliarPossessed",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "通用策略",
+        "deck": "Lucky",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "青蛙",
+        "deck": "Frog",
+        "difficulty": 1,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "紅蓮魔獸壓制",
+        "deck": "GrenMajuThunderBoarder",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "荷魯斯黑炎龍",
+        "deck": "Horus",
+        "difficulty": 1,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "怒剎帝利",
+        "deck": "Kashtira",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "光道／影依／恐龍",
+        "deck": "LightswornShaddoldinosour",
+        "difficulty": 3,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "斬機",
+        "deck": "MathMech",
+        "difficulty": 2,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "通常怪獸",
+        "deck": "MokeyMokey",
+        "difficulty": 1,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "通常怪獸 II",
+        "deck": "MokeyMokeyKing",
+        "difficulty": 1,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "自鳴天琴",
+        "deck": "Orcust",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "三幻魔",
+        "deck": "Phantasm",
+        "difficulty": 0,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "機殼",
+        "deck": "Qliphort",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "階級 5 超量",
+        "deck": "Rank V",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "彩虹",
+        "deck": "Rainbow",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "薔薇／廢鐵同步",
+        "deck": "Level VIII",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "轉生炎獸",
+        "deck": "Salamangreat",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "閃刀姬",
+        "deck": "SkyStriker",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "相劍",
+        "deck": "Swordsoul",
+        "difficulty": 3,
+        "masterRules": [
+            5
+        ]
+    },
+    {
+        "name": "雷龍",
+        "deck": "ThunderDragon",
+        "difficulty": 2,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "壹世壞",
+        "deck": "Tearlaments",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "時間潛行者",
+        "deck": "TimeThief",
+        "difficulty": 2,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "餅蛙",
+        "deck": "Toadally Awesome",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "淘氣仙星",
+        "deck": "Trickstar",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "風魔女／薰風",
+        "deck": "PureWinds",
+        "difficulty": 1,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "魔女工藝割草",
+        "deck": "Witchcraft",
+        "difficulty": 3,
+        "masterRules": [
+            4,
+            5
+        ]
+    },
+    {
+        "name": "妖仙獸",
+        "deck": "Yosenju",
+        "difficulty": 0,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "異熱同心武器",
+        "deck": "Zexal Weapons",
+        "difficulty": 2,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "十二獸",
+        "deck": "Zoodiac",
+        "difficulty": 3,
+        "masterRules": [
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "回復果醬",
+        "deck": "[HealingJAM]",
+        "difficulty": 2,
+        "masterRules": [
+            7
+        ]
+    },
+    {
+        "name": "幻想方舟",
+        "deck": "[ImaginaryArk]",
+        "difficulty": 2,
+        "masterRules": [
+            7
+        ]
+    }
+]

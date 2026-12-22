@@ -1,0 +1,13 @@
+{
+  "schema": "duelstudio-tournament-v1",
+  "matches": [
+    {
+      "event": "Tournament name",
+      "start_at": "2027-01-01T15:30:00+08:00",
+      "deck_a": "First deck",
+      "deck_b": "Second deck",
+      "replay_url": "https://organizer.example/final-game-1.yrpX",
+      "sha256": "64 hex digits from the native replay file"
+    }
+  ]
+}

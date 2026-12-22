@@ -1,0 +1,162 @@
+[
+  {
+    "name": "01 專屬｜耀聖",
+    "deck": "StudioElfnote",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "02 專屬｜烙印",
+    "deck": "Albaz",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "03 專屬｜青眼白龍・新版",
+    "deck": "BE2025",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "04 專屬｜白銀城",
+    "deck": "Labrynth",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "05 專屬｜碼麗絲",
+    "deck": "MalissOCG",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "06 專屬｜雷盟",
+    "deck": "Ryzeal",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "07 專屬｜驅魔修女",
+    "deck": "Exosister",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "08 專屬｜尤貝爾",
+    "deck": "Yubel",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "09 專屬｜阿匹卜",
+    "deck": "Apophis",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "10 專屬｜黑羽",
+    "deck": "Blackwing",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "11 專屬｜電子龍",
+    "deck": "StudioCyberDragon",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "12 專屬｜侵略魔人",
+    "deck": "Evilswarm",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "13 專屬｜守墓",
+    "deck": "Gravekeeper",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "14 專屬｜灰籃",
+    "deck": "Graydle",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "15 專屬｜光道",
+    "deck": "Lightsworn",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "16 專屬｜影靈衣",
+    "deck": "Nekroz",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "17 專屬｜貓牌",
+    "deck": "Neko",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "18 專屬｜三幻魔・新版",
+    "deck": "SacredBeast",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "19 專屬｜超重武者",
+    "deck": "SuperheavySamurai",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  },
+  {
+    "name": "20 專屬｜源質",
+    "deck": "Zefra",
+    "difficulty": 3,
+    "masterRules": [
+      5
+    ]
+  }
+]

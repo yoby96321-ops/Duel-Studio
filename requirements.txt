@@ -1,0 +1,6 @@
+requests
+numpy
+Pillow
+opencv-python
+yt-dlp
+

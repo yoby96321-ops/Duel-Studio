@@ -1,0 +1,6 @@
+Duel Studio 1.0.0 | Modified build · 資料科學第五組
+Corresponding source: https://github.com/yoby96321-ops/Duel-Studio/tree/v1.0.0
+Client and WindBot: see app/LICENSE.txt, app/COPYING.txt and app/WindBot/LICENSE.txt, app/WindBot/COPYING.txt.
+Based on https://github.com/ProjectIgnis/EDOPro and https://github.com/ProjectIgnis/windbot.
+The game assets and card data are supplied locally by the user.
+

@@ -1,0 +1,7 @@
+[
+  {
+    "enabled": false,
+    "url": "https://organizer.example/duelstudio-matches.json",
+    "approved_replay_hosts": []
+  }
+]

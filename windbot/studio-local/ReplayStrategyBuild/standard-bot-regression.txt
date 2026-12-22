@@ -1,0 +1,32 @@
+[26-12-17 13:38:25] Decks initialized, 69 found.
+[26-12-17 13:38:25] Deck found, loading AI_Test
+PASS installed SDK discovers custom executor
+PASS protected hand traps are held with no starter
+PASS normal summon still works; skip protected cards listed first
+PASS summon-triggered search takes priority over a vanilla summon
+PASS search prefers own series and a summon-triggered starter
+PASS 14558127 declines own chain
+PASS 14558127 can respond to enemy chain
+PASS 14558127 does not use interrupt without a chain
+PASS 14558128 declines own chain
+PASS 14558128 can respond to enemy chain
+PASS 14558128 does not use interrupt without a chain
+PASS 73642296 declines own chain
+PASS 73642296 can respond to enemy chain
+PASS 73642296 does not use interrupt without a chain
+PASS 59438930 declines own chain
+PASS 59438930 can respond to enemy chain
+PASS 59438930 does not use interrupt without a chain
+PASS 97268402 declines own chain
+PASS 97268402 can respond to enemy chain
+PASS 97268402 does not use interrupt without a chain
+PASS 97268404 declines own chain
+PASS 97268404 can respond to enemy chain
+PASS 97268404 does not use interrupt without a chain
+PASS 10045474 declines own chain
+PASS 10045474 can respond to enemy chain
+PASS 10045474 does not use interrupt without a chain
+PASS Nibiru does not clear a stronger friendly board
+PASS Nibiru available with more enemy monsters
+PASS Maxx C not used on own turn
+PASS Maxx C still available on opponents turn
